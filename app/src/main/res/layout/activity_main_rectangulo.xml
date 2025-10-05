@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mainRectangulo"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Vista.MainActivityRectangulo">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="25dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rectángulo"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal" style="@style/TitleText"/>
+
+        <EditText
+            android:id="@+id/edtBaseRect"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Base"
+            android:inputType="numberDecimal"  style="@style/InputField"/>
+
+        <EditText
+            android:id="@+id/edtAlturaRect"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Altura"
+            android:inputType="numberDecimal"  style="@style/InputField"/>
+
+        <Button
+            android:id="@+id/btnAreaRect"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calcular Área"  style="@style/ActionButton"/>
+
+        <Button
+            android:id="@+id/btnPeriRect"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calcular Perímetro"  style="@style/ActionButton"/>
+
+        <TextView
+            android:id="@+id/edtResultadoRect"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:text="Resultado:"  style="@style/ResultText"/>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

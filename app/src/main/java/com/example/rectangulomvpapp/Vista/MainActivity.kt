@@ -21,6 +21,7 @@ class MainActivity : AppCompatActivity(){
         val btnRectangulo: Button =findViewById<Button>(R.id.btnRectangulo)
         val btnRombo: Button =findViewById<Button>(R.id.btnRombo)
         val btnCirculo: Button =findViewById<Button>(R.id.btnCirculo)
+        val btnTriangulo: Button =findViewById<Button>(R.id.btnTriangulo)
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
@@ -42,6 +43,10 @@ class MainActivity : AppCompatActivity(){
 
         btnCirculo.setOnClickListener {
             val intent: Intent = Intent(this, MainActivityCirculo::class.java)
+            startActivity(intent)
+        }
+        btnTriangulo.setOnClickListener {
+            val intent: Intent = Intent(this, MainActivityTriangulo::class.java)
             startActivity(intent)
         }
 

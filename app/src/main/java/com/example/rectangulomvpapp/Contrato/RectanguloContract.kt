@@ -1,6 +1,6 @@
 package com.example.rectangulomvpapp.Contrato
 
-interface ContratoRectangulo {
+interface RectanguloContract {
     interface modelo {
         fun area(base: Float, altura: Float): Float
         fun perimetro(base: Float, altura: Float): Float

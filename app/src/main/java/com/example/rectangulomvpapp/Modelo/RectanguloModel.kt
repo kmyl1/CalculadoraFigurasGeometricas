@@ -1,8 +1,8 @@
 package com.example.rectangulomvpapp.Modelo
 
-import com.example.rectangulomvpapp.Contrato.ContratoRectangulo
+import com.example.rectangulomvpapp.Contrato.RectanguloContract
 
-class ModeloRectangulo: ContratoRectangulo.modelo {
+class RectanguloModel: RectanguloContract.modelo {
 
     override fun area(base: Float, altura: Float): Float {
         return base * altura;

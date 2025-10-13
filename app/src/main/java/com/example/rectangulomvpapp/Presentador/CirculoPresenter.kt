@@ -1,12 +1,12 @@
 package com.example.rectangulomvpapp.Presentador
 
-import com.example.rectangulomvpapp.Contrato.ContratoCirculo
-import com.example.rectangulomvpapp.Modelo.CirculoModelo
+import com.example.rectangulomvpapp.Contrato.CirculoContract
+import com.example.rectangulomvpapp.Modelo.CirculoModel
 
 
-class CirculoPresentar(private val vista: ContratoCirculo.vista): ContratoCirculo.presentador {
+class CirculoPresenter(private val vista: CirculoContract.vista): CirculoContract.presentador {
 
-    private val modelo : ContratoCirculo.modelo = CirculoModelo()
+    private val modelo : CirculoContract.modelo = CirculoModel()
 
     override fun area(radio: Float){
         if(modelo.validacion(radio)){

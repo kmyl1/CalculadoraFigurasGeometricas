@@ -36,15 +36,17 @@
 
         <Button
             android:id="@+id/btnAreaRect"
+            style="@style/ActionButton"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Calcular Área"  style="@style/ActionButton"/>
+            android:text="Calcular Area" />
 
         <Button
             android:id="@+id/btnPeriRect"
+            style="@style/ActionButton"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Calcular Perímetro"  style="@style/ActionButton"/>
+            android:text="Calcular Perimetro" />
 
         <TextView
             android:id="@+id/edtResultadoRect"

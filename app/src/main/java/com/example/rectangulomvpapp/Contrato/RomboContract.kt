@@ -1,6 +1,6 @@
 package com.example.rectangulomvpapp.Contrato
 
-interface ContratoRombo {
+interface RomboContract {
 
     interface Modelo {
         fun area(diagonalMayor: Float, diagonalMenor: Float) : Float;

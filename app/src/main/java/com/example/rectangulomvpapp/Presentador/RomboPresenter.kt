@@ -1,11 +1,11 @@
 package com.example.rectangulomvpapp.Presentador
 
-import com.example.rectangulomvpapp.Contrato.ContratoRombo
-import com.example.rectangulomvpapp.Modelo.RomboModelo
+import com.example.rectangulomvpapp.Contrato.RomboContract
+import com.example.rectangulomvpapp.Modelo.RomboModel
 
-class RomboPresentador(private val vista: ContratoRombo.Vista) : ContratoRombo.Presentador {
+class RomboPresenter(private val vista: RomboContract.Vista) : RomboContract.Presentador {
 
-    private val modelo = RomboModelo()
+    private val modelo = RomboModel()
 
     override fun calcularArea(diagonalMayor: Float, diagonalMenor: Float) {
         if (diagonalMayor <= 0f || diagonalMenor <= 0f) {

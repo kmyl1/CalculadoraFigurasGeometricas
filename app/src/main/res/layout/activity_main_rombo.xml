@@ -44,15 +44,17 @@
 
         <Button
             android:id="@+id/btnAreaRombo"
+            style="@style/ActionButton"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Calcular Área"  style="@style/ActionButton"/>
+            android:text="Calcular Area" />
 
         <Button
             android:id="@+id/btnPerimetroRombo"
+            style="@style/ActionButton"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Calcular Perímetro"  style="@style/ActionButton"/>
+            android:text="Calcular Perimetro" />
 
         <TextView
             android:id="@+id/edtResultadoRombo"

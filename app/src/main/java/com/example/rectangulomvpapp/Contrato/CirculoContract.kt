@@ -1,6 +1,6 @@
 package com.example.rectangulomvpapp.Contrato
 
-interface ContratoCirculo {
+interface CirculoContract {
 
     interface modelo {
         fun area(radio: Float): Float

@@ -1,6 +1,6 @@
 package com.example.rectangulomvpapp.Modelo
 
-class RomboModelo {
+class RomboModel {
     fun area(diagonalMayor: Float, diagonalMenor: Float): Float {
         return (diagonalMayor * diagonalMenor) / 2f;
     }

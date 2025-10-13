@@ -1,10 +1,9 @@
 package com.example.rectangulomvpapp.Modelo
 
-import androidx.core.flagging.Flags
-import com.example.rectangulomvpapp.Contrato.ContratoCirculo
+import com.example.rectangulomvpapp.Contrato.CirculoContract
 import kotlin.math.pow
 
-class CirculoModelo: ContratoCirculo.modelo {
+class CirculoModel: CirculoContract.modelo {
 
     override fun area(radio: Float): Float{
         return Math.PI.toFloat() * (radio.pow(2))

@@ -1,11 +1,11 @@
 package com.example.rectangulomvpapp.Presentador
 
-import com.example.rectangulomvpapp.Contrato.ContratoRectangulo
-import com.example.rectangulomvpapp.Modelo.ModeloRectangulo
+import com.example.rectangulomvpapp.Contrato.RectanguloContract
+import com.example.rectangulomvpapp.Modelo.RectanguloModel
 
-class PresentadorRectangulo(private val vista: ContratoRectangulo.vista): ContratoRectangulo.presentador {
+class RectanguloPresenter(private val vista: RectanguloContract.vista): RectanguloContract.presentador {
 
-    private val modelo : ContratoRectangulo.modelo = ModeloRectangulo()
+    private val modelo : RectanguloContract.modelo = RectanguloModel()
 
     override fun area(base: Float, altura: Float){
         if(modelo.validacion(base,altura)){

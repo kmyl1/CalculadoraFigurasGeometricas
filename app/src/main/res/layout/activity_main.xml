@@ -55,6 +55,14 @@
             android:backgroundTint="#5C86BD"
             android:text="Rectangulo" />
 
+        <Button
+            android:id="@+id/btnTriangulo"
+            android:layout_width="189dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:backgroundTint="#62BD5C"
+            android:text="Triangulo" />
+
     </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

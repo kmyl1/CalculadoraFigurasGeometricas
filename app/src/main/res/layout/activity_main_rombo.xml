@@ -63,6 +63,13 @@
             android:textSize="18sp"
             android:text="Resultado:"  style="@style/ResultText"/>
 
+        <Button
+            android:id="@+id/btnRegresarRom"
+            style="@style/ActionButton"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:text="Regresar" />
+
     </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

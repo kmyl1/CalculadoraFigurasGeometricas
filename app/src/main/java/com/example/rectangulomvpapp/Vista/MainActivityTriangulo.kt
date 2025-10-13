@@ -1,5 +1,6 @@
 package com.example.rectangulomvpapp.Vista
 
+import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
@@ -32,6 +33,7 @@ class MainActivityTriangulo : AppCompatActivity(), TrianguloContract.Vista {
         val btnArea: Button =findViewById<Button>(R.id.btnArea);
         val btnPerimetro: Button =findViewById<Button>(R.id.btnPerimetro);
         val btnTipo: Button =findViewById<Button>(R.id.btnTipo);
+        val btnRegresar: Button=findViewById<Button>(R.id.btnRegresarTri);
 
         presentador = TrianguloPresentar(this);
 
@@ -58,6 +60,10 @@ class MainActivityTriangulo : AppCompatActivity(), TrianguloContract.Vista {
             val l2=txtl2.text.toString().toFloat();
             val l3=txtl3.text.toString().toFloat();
             presentador.area(l1,l2,l3)
+        }
+        btnRegresar.setOnClickListener {
+            val intent: Intent = Intent(this, MainActivity::class.java);
+            startActivity(intent)
         }
     }
     override fun showArea(area: Float) {

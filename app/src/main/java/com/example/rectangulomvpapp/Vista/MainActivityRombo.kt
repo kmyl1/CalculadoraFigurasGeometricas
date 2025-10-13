@@ -1,5 +1,6 @@
 package com.example.rectangulomvpapp.Vista
 
+import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
@@ -25,6 +26,7 @@ class MainActivityRombo : AppCompatActivity(), RomboContract.Vista {
         val btnArea = findViewById<Button>(R.id.btnAreaRombo);
         val btnPeri = findViewById<Button>(R.id.btnPerimetroRombo);
         val txtRes = findViewById<TextView>(R.id.edtResultadoRombo);
+        val btnRegresar: Button=findViewById<Button>(R.id.btnRegresarRom);
 
         btnArea.setOnClickListener {
             presenter.calcularArea(
@@ -36,6 +38,10 @@ class MainActivityRombo : AppCompatActivity(), RomboContract.Vista {
             presenter.calcularPerimetro(
                 edtLado.text.toString().toFloatOrNull() ?: 0f
             )
+        }
+        btnRegresar.setOnClickListener {
+            val intent: Intent = Intent(this, MainActivity::class.java);
+            startActivity(intent)
         }
     }
 
